@@ -1,0 +1,63 @@
+{
+  "manifest_version": 2,
+  "name": "Sauna Cedar",
+  "version": "1.0.0",
+  "description": "A warm light theme in cedar and pale wood tones, with dark ink text and one ember accent. Easy to read all day.",
+  "author": "DIVELUX",
+  "homepage_url": "https://diveluxsaunahat.com/pages/sauna-tools",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "sauna-cedar@diveluxsaunahat.com",
+      "strict_min_version": "128.0"
+    }
+  },
+  "icons": {
+    "32": "icons/icon-32.png",
+    "64": "icons/icon-64.png",
+    "128": "icons/icon-128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": "#e6cfae",
+      "frame_inactive": "#ecdcc4",
+      "tab_background_text": "#2b1d12",
+      "tab_background_separator": "#b8936a",
+      "tab_selected": "#f6ead8",
+      "tab_text": "#2b1d12",
+      "tab_line": "#f0762e",
+      "tab_loading": "#f0762e",
+      "toolbar": "#f6ead8",
+      "toolbar_text": "#2b1d12",
+      "toolbar_top_separator": "#d9bf9b",
+      "toolbar_bottom_separator": "#d9bf9b",
+      "toolbar_vertical_separator": "#c9a982",
+      "toolbar_field": "#fffaf2",
+      "toolbar_field_text": "#2b1d12",
+      "toolbar_field_border": "#b8936a",
+      "toolbar_field_focus": "#ffffff",
+      "toolbar_field_text_focus": "#2b1d12",
+      "toolbar_field_border_focus": "#f0762e",
+      "toolbar_field_highlight": "#f9d3b4",
+      "toolbar_field_highlight_text": "#2b1d12",
+      "button_background_hover": "rgba(74, 52, 35, 0.12)",
+      "button_background_active": "rgba(74, 52, 35, 0.22)",
+      "icons": "#4a3423",
+      "icons_attention": "#c2541a",
+      "popup": "#fffaf2",
+      "popup_text": "#2b1d12",
+      "popup_border": "#c9a982",
+      "popup_highlight": "#f9d3b4",
+      "popup_highlight_text": "#2b1d12",
+      "sidebar": "#fbf4e9",
+      "sidebar_text": "#2b1d12",
+      "sidebar_border": "#d9bf9b",
+      "sidebar_highlight": "#f9d3b4",
+      "sidebar_highlight_text": "#2b1d12",
+      "sidebar_highlight_border": "#f0762e"
+    },
+    "properties": {
+      "color_scheme": "light",
+      "content_color_scheme": "light"
+    }
+  }
+}
